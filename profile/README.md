@@ -21,6 +21,5 @@ The firm provides accounting, audit, tax and business advisory services, with pa
 - **Condominiums, co-ops and homeowners associations.** Bookkeeping, audits, tax and budgeting for boards.
 - **Non-profit organisations.** Tax-exempt status, annual filings and financial statements.
 - **Individuals.** Tax, personal financial planning, estate planning and wealth management.
-- **Technology and automation.** A Restaurant365 platform tailored to restaurant and franchise clients, and software built in-house for the firm's own accounting work.<img width="62" height="24"  />
-
+- **Technology and automation.** A Restaurant365 platform tailored to restaurant and franchise clients, and software built in-house for the firm's own accounting work.
 
